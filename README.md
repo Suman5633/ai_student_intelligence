@@ -77,3 +77,20 @@ B.Tech CSE (AI & ML)
 ## 📜 License
 
 MIT License
+
+## 📸 Application Screenshots
+
+### 1. Academic Performance Prediction
+![Academic Prediction](screenshots/academic_prediction.png)
+
+### 2. Student Skill Gap Analysis
+![Skill Analysis](screenshots/skill_analysis.png)
+
+### 3. Career Recommendation Engine
+![Career Recommendation](screenshots/career_recommendation.png)
+
+### 4. Internship Readiness Assessment
+![Internship Readiness][def]
+
+
+[def]: screenshots/internship_readiness.png
